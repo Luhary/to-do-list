@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Простой To-Do List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="todo-app">
+    <h1>To-Do с аккаунтом</h1>
+
+    <section id="auth-section" class="card">
+      <h2>Вход / Регистрация</h2>
+      <form id="auth-form" class="stack-form">
+        <input id="username-input" type="text" placeholder="Логин" autocomplete="off" required>
+        <input id="password-input" type="password" placeholder="Пароль" required>
+        <div class="row-buttons">
+          <button type="button" id="register-btn">Регистрация</button>
+          <button type="button" id="login-btn">Войти</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="todo-section" class="card hidden">
+      <div class="todo-head">
+        <p id="welcome-text"></p>
+        <button id="logout-btn" type="button" class="danger">Выйти</button>
+      </div>
+
+      <form id="todo-form" class="stack-form">
+        <input id="todo-input" type="text" placeholder="Текст задачи..." autocomplete="off" required>
+        <input id="deadline-input" type="datetime-local">
+        <button type="submit">Добавить задачу</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+
+    <p id="message" class="message"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
